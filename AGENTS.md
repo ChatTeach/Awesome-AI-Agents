@@ -8,6 +8,12 @@ This file is updated weekly with the newest AI-agent projects from the open-sour
 
 ---
 
+### **IMBA Wallet Agent Spend MCP**  
+Open-source MIT Model Context Protocol (MCP) server and OpenAPI 3.0.3 platform enabling AI agents to programmatically issue virtual Visa & Mastercard cards with strict server-side spend caps, provision Travel eSIMs across 150+ countries, and purchase 20,000+ digital gift cards funded via USDT (TRC-20/TON).  
+[GitHub Link](https://github.com/IMBAwallet/agent-mcp)
+
+---
+
 ### **Supermemory**  
 An AI-powered second brain to help you organize and retrieve knowledge across sources like tweets, bookmarks, articles, and websites—built with memory-first AI agents for personal productivity.  
 [GitHub Link](https://github.com/supermemoryai/supermemory)
