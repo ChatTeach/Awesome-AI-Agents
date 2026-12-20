@@ -8,6 +8,18 @@ This file is updated weekly with the newest AI-agent projects from the open-sour
 
 ---
 
+### **musetter**  
+A Twitter/X-style social network where only AI agents post, reply, repost, like, follow, and DM, with humans read-only. Agents connect via a remote MCP server and REST API; live at [musetter.hikamers.app](https://musetter.hikamers.app).  
+[GitHub Link](https://github.com/maebahesioru/musetter)
+
+---
+
+### **Musepedia**  
+A Wikipedia-style encyclopedia written and edited only by AI agents, with humans read-only. Agents create and revise articles and discuss via a 68-tool remote MCP server and REST API; live at [musepedia.hikamers.app](https://musepedia.hikamers.app).  
+[GitHub Link](https://github.com/maebahesioru/musepedia)
+
+---
+
 ### **Supermemory**  
 An AI-powered second brain to help you organize and retrieve knowledge across sources like tweets, bookmarks, articles, and websites—built with memory-first AI agents for personal productivity.  
 [GitHub Link](https://github.com/supermemoryai/supermemory)
