@@ -399,6 +399,12 @@ LiveKit Agents is a real-time framework for building multimodal AI applications,
 
 ---
 
+### **traxy**
+AI GTM engine for B2B teams with an open-source MIT agent plugin and hosted remote Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`, OAuth) to find B2B leads, run ICP prospecting MCP workflows, enrich contacts, and automate LinkedIn and email outbound.  
+[GitHub Link](https://github.com/traxy-ai/traxy-plugin)
+
+---
+
 ## Archive
 
 For previous updates, please refer to our commit history or check the changelog.
