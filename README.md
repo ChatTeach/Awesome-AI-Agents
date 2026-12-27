@@ -46,6 +46,7 @@ The `AGENTS.md` file contains a regularly updated and categorized list of open-s
 - Demo Links (if available)
 
 👉 **[Explore AI Agent Projects →](AGENTS.md)**
+- **[IPtorch](https://iptorch.com)** - Agentic prior-art search and claim-charting for mechanical US utility grants (1976+) and European patent publications (1978+), with a free remote MCP server (`https://iptorch.com/mcp/open`).
 
 ## 🤝 Contribute to Our Repository
 
